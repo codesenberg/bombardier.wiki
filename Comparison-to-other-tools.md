@@ -1,6 +1,7 @@
 A short, shallow and somewhat incomplete comparison to other similar tools.
 
-[wrk](https://github.com/wg/wrk)/[wrk2](https://github.com/giltene/wrk2)
+###[wrk](https://github.com/wg/wrk)/[wrk2](https://github.com/giltene/wrk2)
+
 Excellent tool and strong competitor indeed.
 Pros:
 * Both have excellent performance. In my tests(on my machine OFK) both were 1.5-2x times faster;
@@ -10,7 +11,8 @@ Pros:
 Cons:
 * AFAIK, you can't build none of those on Window(feel free to correct me).
 
-[vegeta](https://github.com/tsenart/vegeta)
+###[vegeta](https://github.com/tsenart/vegeta)
+
 Haven't used this one too much.
 Pros:
 * Really good and thorough README;
@@ -20,7 +22,8 @@ Cons:
 * I'm afraid the garbage generation on high RPS is so high you can't complete even a run for 1m with 50k RPS(I wasn't able to do so on my machine);
 I would also like to point out that maybe the number of options is way too big. For now, I aim for a much simpler tool/functionality.
 
-[boom](https://github.com/rakyll/boom)
+###[boom](https://github.com/rakyll/boom)
+
 Pros:
 * Has a fair set of options to choose from.
 
