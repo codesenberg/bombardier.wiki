@@ -6,7 +6,7 @@ Excellent tool and strong competitor indeed.
 Pros:
 * Both have excellent performance. In my tests(on my machine OFC) both were 1.5-2x times faster;
 * Both support scripting in Lua;
-* Also, I should probably notice that you can limit RPS with wrk2.
+* Also, I should probably note that you can limit RPS with wrk2.
 
 Cons:
 * AFAIK, you can't build none of those on Windows(feel free to correct me).
