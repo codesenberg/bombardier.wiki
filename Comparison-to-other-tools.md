@@ -1,6 +1,6 @@
 A short, shallow and somewhat incomplete comparison to other similar tools.
 
-###[wrk](https://github.com/wg/wrk)/[wrk2](https://github.com/giltene/wrk2)
+### [wrk](https://github.com/wg/wrk)/[wrk2](https://github.com/giltene/wrk2)
 
 Excellent tool and strong competitor indeed.
 Pros:
@@ -11,7 +11,7 @@ Pros:
 Cons:
 * AFAIK, you can't build none of those on Windows(feel free to correct me).
 
-###[vegeta](https://github.com/tsenart/vegeta)
+### [vegeta](https://github.com/tsenart/vegeta)
 
 Haven't used this one too much.
 Pros:
@@ -22,7 +22,7 @@ Cons:
 * I'm afraid the allocation rate on high RPS is so high you can't complete even a run for 1m requests with 50k RPS(I wasn't able to do so on my machine);
 I would also like to point out that, maybe, the number of options is way too big. For now, I aim for a much simpler tool/functionality.
 
-###[hey](https://github.com/rakyll/hey)(previously known as *boom*)
+### [hey](https://github.com/rakyll/hey)(previously known as *boom*)
 
 Pros:
 * Has a fair set of options to choose from.
