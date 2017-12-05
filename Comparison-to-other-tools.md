@@ -17,7 +17,7 @@ Pros:
 * Really good and thorough README.
 
 Cons:
-* I'm afraid the allocation rate on high RPS is so high you can't complete even a run for 1m requests with 50k RPS(I wasn't able to do so on my machine);
+* I'm afraid the allocation rate on high RPS is so high you can't complete even a run for 1m requests with 50k RPS (I wasn't able to do so on my machine);
 I would also like to point out that, maybe, the number of options is way too big. For now, I aim for a much simpler tool/functionality.
 
 ### [hey](https://github.com/rakyll/hey) (previously known as *boom*)
