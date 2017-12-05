@@ -4,7 +4,7 @@ A short, shallow and somewhat incomplete comparison to other similar tools.
 
 Excellent tool and strong competitor indeed.
 Pros:
-* Both have excellent performance. In my tests(on my machine OFC) both were 1.5-2x times faster;
+* Both have excellent performance. In my tests (on my machine OFC) both were 1.5-2x times faster;
 * Both support scripting in Lua.
 
 Cons:
@@ -20,7 +20,7 @@ Cons:
 * I'm afraid the allocation rate on high RPS is so high you can't complete even a run for 1m requests with 50k RPS(I wasn't able to do so on my machine);
 I would also like to point out that, maybe, the number of options is way too big. For now, I aim for a much simpler tool/functionality.
 
-### [hey](https://github.com/rakyll/hey)(previously known as *boom*)
+### [hey](https://github.com/rakyll/hey) (previously known as *boom*)
 
 Pros:
 * Has a fair set of options to choose from.
