@@ -1,5 +1,7 @@
 A short, shallow and somewhat incomplete comparison to other similar tools.
 
+## Tools
+
 ### [wrk](https://github.com/wg/wrk)/[wrk2](https://github.com/giltene/wrk2)
 
 Excellent tool and strong competitor indeed.
@@ -29,7 +31,7 @@ Cons:
 * Allocates memory proportional to number of request. In other words you can't fire some crazy amount of requests (if you really need to) and GC may have negative impact on performance;
 * Throughput in my tests was generally lower. From 1x to 2x, but in some cases hey was faster (maybe, I'll investigate on this one in the future).
 
-### Goals of bombardier
+## Goals of bombardier
 To sum things up, I want my tool to be:
 * Simple too use, but not overly so;
 * Fast;
