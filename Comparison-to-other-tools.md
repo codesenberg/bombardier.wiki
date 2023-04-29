@@ -4,8 +4,8 @@ A short, shallow and somewhat incomplete comparison to other similar tools.
 
 Excellent tool and strong competitor indeed.
 Pros:
-* Both have excellent performance. In my tests (on my machine OFC) wrk was 1.5-2x times faster;
-* wrk support scripting in Lua.
+* Both have excellent performance. In my tests (on my machine OFC) both were 1.5-2x times faster than bombardier;
+* both support scripting in Lua.
 
 Cons:
 * AFAIK, you can't build none of those on Windows (feel free to correct me).
