@@ -4,8 +4,8 @@ A short, shallow and somewhat incomplete comparison to other similar tools.
 
 Excellent tool and strong competitor indeed.
 Pros:
-* Both have excellent performance. In my tests (on my machine OFC) both were 1.5-2x times faster;
-* Both support scripting in Lua.
+* Both have excellent performance. In my tests (on my machine OFC) wrk was 1.5-2x times faster;
+* wrk support scripting in Lua.
 
 Cons:
 * AFAIK, you can't build none of those on Windows (feel free to correct me).
@@ -30,7 +30,7 @@ Cons:
 * Throughput in my tests was generally lower. From 1x to 2x, but in some cases hey was faster (maybe, I'll investigate on this one in the future).
 
 To sum things up, I'll list goals that this project has and what I want my tool to be:
-* Simple too use, but not too simple;
+* Simple too use, but not overly so;
 * Fast;
 * Reliable;
 * hassle-free building on Windows.
