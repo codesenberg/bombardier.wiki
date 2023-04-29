@@ -29,7 +29,8 @@ Cons:
 * Allocates memory proportional to number of request. In other words you can't fire some crazy amount of requests (if you really need to) and GC may have negative impact on performance;
 * Throughput in my tests was generally lower. From 1x to 2x, but in some cases hey was faster (maybe, I'll investigate on this one in the future).
 
-To sum things up, I'll list goals that this project has and what I want my tool to be:
+### Goals of bombardier
+To sum things up, I want my tool to be:
 * Simple too use, but not overly so;
 * Fast;
 * Reliable;
